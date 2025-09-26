@@ -1,5 +1,3 @@
-# VirtualBox and Kali Linux Basic Config
-
 ### URL for VirtualBox Download:
 https://www.oracle.com/virtualization/technologies/vm/downloads/virtualbox-downloads.html
 
